@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "vn.tsmart.cine",
+  "versionCode": 75,
+  "versionName": "0.7.5",
+  "apkUrl": "https://github.com/nguyenvantu2006-cmyk/tsmart-phim-ota/releases/download/v206/TSMART-PHIM-v206-OTA-signed.apk",
+  "apkSha256": "0e870a6bb1a9f9e0759e42175ea80d9904bf72d290e757898d80c7e987fae994",
+  "signerSha256": "bd3a55bd6ee4416de24e764fec343469e5579bc5a5de41a2dee562cee6c4560e",
+  "sizeBytes": 1819880,
+  "notes": "Sắp xếp nguồn phát lên đầu thanh bên; bản thử cập nhật OTA"
+}
