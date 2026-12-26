@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "vn.tsmart.cine",
-  "versionCode": 78,
-  "versionName": "0.7.8",
-  "apkUrl": "https://github.com/nguyenvantu2006-cmyk/tsmart-phim-ota/releases/download/v209/TSMART-PHIM-v209-OTA-signed.apk",
-  "apkSha256": "99a985d5872ff697bf3dda05590a400c4f4338b516885bfecd55daae43e131e3",
+  "versionCode": 86,
+  "versionName": "0.7.16",
+  "apkUrl": "https://github.com/nguyenvantu2006-cmyk/tsmart-phim-ota/releases/download/v217/TSMART-PHIM-v217-OTA-signed.apk",
+  "apkSha256": "08a50f88dfeefe0678d64e99a69a388cd6794a61277b3cbc27f366fa2adb1d8d",
   "signerSha256": "bd3a55bd6ee4416de24e764fec343469e5579bc5a5de41a2dee562cee6c4560e",
-  "sizeBytes": 1823976,
-  "notes": "Sắp xếp thanh bên theo thứ tự yêu cầu, đổi biểu tượng cập nhật và sửa cài OTA trên máy chiếu JMGO"
+  "sizeBytes": 1832234,
+  "notes": "Thu nhỏ video web trên trang đang mở, Back và OK để phóng to lại."
 }
