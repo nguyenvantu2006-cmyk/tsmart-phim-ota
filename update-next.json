@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "vn.tsmart.cine",
+  "versionCode": 115,
+  "versionName": "0.7.76-pointer-replace",
+  "apkUrl": "https://github.com/nguyenvantu2006-cmyk/tsmart-phim-ota/releases/download/v326-pointer-replace/TSMART-PHIM-v326-pointer-replace.apk",
+  "apkSha256": "74464fedabb83cd0207acecd0271bdadb35c0eac6e95bacd1cb6ccb451f491d3",
+  "signerSha256": "8ceb966c39b6da2db5715b60352ff216f62ddccda8f638ee062a6c3ac4b769a5",
+  "sizeBytes": 306627253,
+  "notes": "Tự đóng video thu nhỏ cũ khi video mới bắt đầu phát. Chỉnh điểm bấm con trỏ trùng đầu nhọn."
+}
